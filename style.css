@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #18181b;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+    width: 300px;
+}
+
+fieldset{
+    padding: 20px;
+    border: 3px solid rgb(163, 161, 161);
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.p, label{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(163, 161, 161);
+    font-weight: 600;
+}
+
+label{
+    display: flex;
+    margin-top: 15px;
+    align-items: center;
+}
+
+input{
+    margin-right: 10px;
+    padding: 10px;
+    appearance: none;
+    width: 5px;
+    height: 5px;
+    border: 2px solid rgb(163, 161, 161);
+    border-radius: 50%;
+    display: grid;
+    place-content: center;
+    transition: border-color 0.2s ease;
+    transition: 0.4s;
+}
+
+input:checked{
+    background-color: rgb(163, 161, 161);
+    transition: 0.4s;
+}
+
+button{
+    border: 3px solid rgb(163, 161, 161);
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    outline: 0;
+    margin-bottom: 20px;
+    background-color: #18181b;
+    color: rgb(163, 161, 161);
+}
+
+#result{
+    color: rgb(163, 161, 161);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-top: 30px;
+    text-align: center;
+    width: 300px;
+}
+
+
+h1{
+    color: rgb(163, 161, 161);
+    font-family: Arial, Helvetica, sans-serif;  
+    font-size: 20px;
+    margin-top: 100px;
+}
